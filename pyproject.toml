@@ -1,0 +1,10 @@
+[project]
+name = "network-tables-docker-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pynetworktables>=2021.0.0",
+    "ultralytics>=8.4.9",
+]
